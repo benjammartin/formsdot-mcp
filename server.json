@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benjammartin/forms",
+  "title": "forms.",
+  "description": "Fill official IRS, USCIS & passport forms as a PDF from chat. $4.90 per form, preview free.",
+  "websiteUrl": "https://formsdot.com",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.formsdot.com/mcp"
+    }
+  ]
+}
